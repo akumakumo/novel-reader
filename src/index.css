@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* —— Design Tokens —— */
+:root {
+  --surface: #fafbfc;
+  --surface-alt: #f3f4f6;
+  --sidebar: #f6f7f9;
+  --card: #ffffff;
+  --border: #e5e7eb;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+  --accent: #6366f1;
+  --accent-subtle: #eef2ff;
+  --reading-bg: #faf9f7;
+  --reading-text: #292524;
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.03);
+  --shadow-hover: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.dark {
+  --surface: #0f0f0f;
+  --surface-alt: #1a1a1a;
+  --sidebar: #141414;
+  --card: #1a1a1a;
+  --border: #2a2a2a;
+  --text-primary: #e5e5e5;
+  --text-secondary: #888888;
+  --text-tertiary: #666666;
+  --accent: #818cf8;
+  --accent-subtle: #1e1b4b;
+  --reading-bg: #1a1917;
+  --reading-text: #d6d3d1;
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.2);
+  --shadow-hover: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* —— Base —— */
+body {
+  margin: 0;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: var(--surface);
+  color: var(--text-primary);
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* —— Reading Typography —— */
+.reader-text {
+  font-family: "Noto Serif SC", "Source Han Serif SC", "PingFang SC", "STSong", "SimSun", serif;
+  line-height: 1.9;
+  letter-spacing: 0.01em;
+  color: var(--reading-text);
+}
+
+/* EPUB HTML 内容中的图片 */
+.reader-html img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.2em auto;
+  border-radius: 4px;
+}
+.reader-html svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.2em auto;
+}
+
+/* —— Scrollbar —— */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--text-tertiary); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-secondary); }
+
+/* —— Smooth transitions —— */
+* { transition: background-color 0.2s ease, border-color 0.2s ease; }

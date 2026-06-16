@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-electron
+release
+*.log
+*.tsbuildinfo
+
+# tsc compiled output
+src/**/*.js
+electron/main.js
+vite.config.js
